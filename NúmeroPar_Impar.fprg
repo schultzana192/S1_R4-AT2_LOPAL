@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="N&#250;meroPar_Impar"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 07:52:14 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTAxOzIwMjYtMDQtMTU7IjA3OjMzOjIzICI7MjI5Mg=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTAxOzIwMjYtMDQtMTU7IjA3OjUyOjE0ICI7MTsyNDAx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numInteiro" type="Integer" array="False" size=""/>
+            <output expression="&quot;coloque o n&#250;mero inteiro&quot;" newline="True"/>
+            <input variable="numInteiro"/>
+            <if expression="numInteiro % 2 =0">
+                <then>
+                    <output expression="&quot;O n&#250;mero ser&#225; par&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;O n&#250;mero ser&#225; impar&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
