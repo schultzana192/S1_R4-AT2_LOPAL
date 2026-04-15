@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Cashback"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 08:22:33 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTAxOzIwMjYtMDQtMTU7IjA3OjUyOjMxICI7MjI5Mg=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTAxOzIwMjYtMDQtMTU7IjA4OjIyOjMzICI7MTsyNDAw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numCompra, novoValor, numDesconto, cashback" type="Real" array="False" size=""/>
+            <output expression="&quot;escreva o valor da compra&quot;" newline="True"/>
+            <input variable="numCompra"/>
+            <if expression="numCompra &gt;= 150">
+                <then>
+                    <assign variable="numDesconto" expression="numCompra * 2/100"/>
+                    <assign variable="novoValor" expression="numCompra - numDesconto"/>
+                    <output expression="&quot;o desconto ser&#225; de&quot; &amp;numDesconto" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="cashback" expression="numCompra * 2/100"/>
+                    <output expression="&quot;o cashback ser&#225;&quot; &amp;cashback" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
